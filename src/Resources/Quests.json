@@ -2238,6 +2238,7 @@
     "RewardExperience": 70,
     "RewardItems": [],
     "PrerequisiteQuestId": 1801,
+    "NextQuestId": 9201,
     "NotificationAvailable": 2,
     "NotificationActive": 6,
     "Goals": [
@@ -2247,6 +2248,32 @@
         "DescriptionId": 94264,
         "DialogueId": 94265,
         "Targets": [{ "NpcId": 2045 }]
+      }
+    ]
+  },
+  {
+    "Name": "Brawler: Bringing Back Brazenfist",
+    "QuestId": 9201,
+    "TitleId": 140531,
+    "DescriptionId": 140532,
+    "GiverDialogueId": 140530,
+    "ObjectiveDescriptionId": 140543,
+    "IconId": 43278,
+    "GiverNpcId": 2045,
+    "TargetNpcId": 41000,
+    "RewardCoins": 6,
+    "RewardExperience": 90,
+    "RewardItems": [],
+    "PrerequisiteQuestId": 3290,
+    "NotificationAvailable": 2,
+    "NotificationActive": 6,
+    "Goals": [
+      {
+        "Type": 0,
+        "NameId": 140550,
+        "DescriptionId": 140551,
+        "DialogueId": 140533,
+        "Targets": [{ "NpcId": 41000 }]
       }
     ]
   },

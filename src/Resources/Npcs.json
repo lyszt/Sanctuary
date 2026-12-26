@@ -40948,5 +40948,12 @@
     "Name": "Wonders Mystery Chest",
     "ModelId": 4460,
     "ModelFileName": "sg_mystery_chest_05.adr"
+  },
+  {
+    "Id": 41000,
+    "NameId": 20671,
+    "Name": "Carlos Brazenfist",
+    "ModelId": 4499,
+    "ModelFileName": "human_m_merchant_brawler_caucasian.agr"
   }
 ]
